@@ -15,7 +15,7 @@ Every work done, should target the main branch of the current released major ver
 Except when there is a release planned.
 
 If a release is planned, the work on the main branch stops, so a package could be build, which in best case does not change anymore.
-At the same time a temporary branch `next` is created, which will be the target branch for all new work during the release phase.
+At the same time a temporary branch `next` is created or updated to the latest state of the major version branch, which will be the target branch for all new work during the release phase.
 The `next` branch will be used from the time the release is prepared, until one or two weeks after the release date.
 This is precaution in case a serious issue has broken the release and needs a quick fix within an additional release.
 After this transition period, the `next` branch is merged back into the main branch and the work will go on as usual.
