@@ -10,8 +10,8 @@ That is why we are also adapt that to branch names.
 
 Examples:
 * Branches
-** fix/resolve-issue-with-user-login-validation
-** feat/Implement-user-profile-image-upload-functionality
+ * fix/resolve-issue-with-user-login-validation
+ * feat/Implement-user-profile-image-upload-functionality
 
 # Branching model Shopware 5
 
