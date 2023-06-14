@@ -1,6 +1,6 @@
 ## General information
 
-**We are using [Conventional Commits](https://www.conventionalcommits.org/en/v1.0.0/)**
+**The Shopware 5 project is using [Conventional Commits](https://www.conventionalcommits.org/en/v1.0.0/)**
 
 
 
