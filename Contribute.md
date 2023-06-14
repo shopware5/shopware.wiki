@@ -12,7 +12,9 @@ That is why we are also adapt that to branch names.
 
 **Branches**
 > - fix/resolve-issue-with-user-login-validation
+>   fixes: #123
 > - feat/Implement-user-profile-image-upload-functionality
+>   fixes: #456
 
 **Commit message**
 > - fix: resolve issue with user login validation
