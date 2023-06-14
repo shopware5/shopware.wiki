@@ -11,17 +11,22 @@ That is why we are also adapt that to branch names.
 ### Examples:
 
 **Branches**
-> - fix/resolve-issue-with-user-login-validation
+>fix/resolve-issue-with-user-login-validation
 
-> - feat/Implement-user-profile-image-upload-functionality
+>feat/Implement-user-profile-image-upload-functionality
 
 
 **Commit message**
-`- fix: resolve issue with user login validation`
-`fixes: #123`
 
-`- feat: Implement user profile image upload functionality`
-`fixes: #456`
+>
+>fix: resolve issue with user login validation
+>
+>fixes: #123
+
+
+>feat: Implement user profile image upload functionality`
+>
+>fixes: #456`
 
 # Branching model Shopware 5
 
