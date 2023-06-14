@@ -1,0 +1,1 @@
+Go to [home page](https://github.com/shopware5/shopware/wiki)
