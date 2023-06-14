@@ -5,7 +5,7 @@
 Conventional Commits is a standard way of formatting commit messages in software development. It helps teams communicate changes effectively, automate release notes, and improve collaboration. By using predefined types and scopes, such as feat for new features and fix for bug fixes, it simplifies the process of tracking and understanding code changes.
 Examples:
 
-* fix/Resolve_issue_with_user_login_validation
+* fix/resolve_issue_with_user_login_validation
 * feat/Implement_user_profile_image_upload_functionality
 
 ## Branching model Shopware 5
