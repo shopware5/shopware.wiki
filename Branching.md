@@ -7,6 +7,7 @@ It helps teams communicate changes effectively, automate release notes, and impr
 By using predefined types and scopes, such as feat for new features and fix for bug fixes, it simplifies the process of tracking and understanding code changes.
 That is why we are also adapt that to branch names.
 
+
 Examples:
 
 * fix/resolve-issue-with-user-login-validation
