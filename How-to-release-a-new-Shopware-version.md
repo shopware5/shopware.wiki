@@ -1,0 +1,26 @@
+# Preparation
+
+## Upgrade.md
+
+Make sure that, the [UPGRADE.md](https://github.com/shopware/shopware/blob/5.7/UPGRADE-5.7.md) file is up-to-date
+and has the correct version
+
+There should be at least a heading for each version with a link to the change from the version before. [Example](https://github.com/shopware/shopware/blob/v5.7.14/UPGRADE-5.7.md#5714)
+
+## New version in the Shopware Business Platform (SBP)
+
+Ping a Shopware employee, to create the new version in the SBP.
+This is needed for the extension store and plugin manufacturers. 
+
+# Run package test pipeline
+
+Make sure that the package testsuite is running and green. (To be moved to GitHub)
+
+# Release
+
+- Create a new tag `GIT_COMMITTER_DATE="$(git show --format=%aD | head -1)" git tag -s -a v5.7.20 -m "Tag version 5.7.20"`
+- `git push --tags`
+
+This will trigger the [release workflow](https://github.com/shopware5/shopware/blob/5.7/.github/workflows/create-release.yml).
+After the action is finished, a new releases should be published.
+The action of the [release cache](https://github.com/shopware5/shopware-release-cache) should be executed, to make the release available for the auto-updater.
