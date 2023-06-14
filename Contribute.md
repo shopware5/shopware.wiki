@@ -8,8 +8,9 @@ By using predefined types and scopes, such as feat for new features and fix for 
 That is why we are also adapt that to branch names.
 
 
-Examples:
-- Branches
+### Examples:
+
+**Branches**
  - fix/resolve-issue-with-user-login-validation
  - feat/Implement-user-profile-image-upload-functionality
 
