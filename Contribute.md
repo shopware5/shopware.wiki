@@ -71,7 +71,7 @@ When you create a new pull request on GitHub normally it will get a first sight 
     </tr>
     <tr>
         <td>
-            <img src="/community/img/label-incomplete.jpg" />
+            Incomplete
         </td>
         <td>
             Your pull request is incomplete. It is either missing some of the necessary information, or your code implementation is not sufficient to fix the issue. Mostly there will be a comment by our developers which gives you further information of what is missing.
@@ -79,7 +79,7 @@ When you create a new pull request on GitHub normally it will get a first sight 
     </tr>
     <tr>
         <td>
-            <img src="/community/img/label-tests.jpg" />
+            Missing Tests
         </td>
         <td>
             When you want to commit a new feature or bigger change it is highly necessary that you provide the corresponding tests for it. We only accept new features or bug fixes which are completely tested.
@@ -87,7 +87,7 @@ When you create a new pull request on GitHub normally it will get a first sight 
     </tr>
     <tr>
         <td>
-            <img src="/community/img/label-question.jpg" />
+            Question
         </td>
         <td>
             Our developers have a question about your code and want to talk with you. They will either comment directly in your code or in the main conversation of the pull request. Try to give them all needed information as detailed as possible so that they can understand what you want to achieve with your changes.
@@ -95,7 +95,7 @@ When you create a new pull request on GitHub normally it will get a first sight 
     </tr>
     <tr>
         <td>
-            <img src="/community/img/label-declined.jpg" />
+            Declined
         </td>
         <td>
             Your pull request was declined by our developers and is closed. No reason to be sad. It can have very different reasons. We understand that it sometimes can be hard to understand the reason behind this. Mostly there will be a comment by our developers about why it was declined.
@@ -103,7 +103,7 @@ When you create a new pull request on GitHub normally it will get a first sight 
     </tr>
     <tr>
         <td>
-            <img src="/community/img/label-scheduled.jpg" />
+            Scheduled
         </td>
         <td>
             Yeaha! You made the first step towards the holy grail. Your changes had been reviewed by our developers and they decided that you provided a good benefit for our product. Your pull request will be imported to our ticket system and will go through our internal workflow. You will find a comment containing the ticket number to follow the status.
@@ -111,7 +111,7 @@ When you create a new pull request on GitHub normally it will get a first sight 
     </tr>
     <tr>
         <td>
-            <img src="/community/img/label-pick.jpg" />
+            Quick-Pick
         </td>
         <td>
             You are a lucky one! The changes you provide are only a small fix which is easy to test and implement. Our developers decided to quickly integrate this to our software.
@@ -119,7 +119,7 @@ When you create a new pull request on GitHub normally it will get a first sight 
     </tr>
     <tr>
         <td>
-            <img src="/community/img/label-accepted.jpg" />
+            Accepted
         </td>
         <td>
             Your changes are finally accepted. The pull request passed our internal workflow. Your changes will be released with one of the next releases.
