@@ -40,3 +40,8 @@ This `next` branch becomes the target for all new work during the release phase.
 It remains active from the preparation of the release until one or two weeks after the release date.
 This precautionary measure ensures that any critical issues discovered after the release can be quickly addressed with an additional release. 
 After this transition period, the `next` branch is merged back into the main branch, and work continues as usual.
+
+## Workflow
+* Before creating a pull request, it's important to ensure that your branch is up to date with the latest changes from the target branch. To accomplish this, we recommend performing a rebase on your branch:
+`git pull --rebase repository-name target-branch` (git pull --rebase origin 5.7)
+
