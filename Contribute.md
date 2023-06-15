@@ -86,10 +86,10 @@ When you create a new pull request on GitHub normally it will get a first sight 
     </tr>
     <tr>
         <td>
-            Question
+            Hacktoberfest-accepted 
         </td>
         <td>
-            Our developers have a question about your code and want to talk with you. They will either comment directly in your code or in the main conversation of the pull request. Try to give them all needed information as detailed as possible so that they can understand what you want to achieve with your changes.
+            PR is accepted by us for Hacktoberfest.
         </td>
     </tr>
     <tr>
@@ -102,18 +102,10 @@ When you create a new pull request on GitHub normally it will get a first sight 
     </tr>
     <tr>
         <td>
-            Scheduled
+            Closed by author
         </td>
         <td>
-            Yeaha! You made the first step towards the holy grail. Your changes had been reviewed by our developers and they decided that you provided a good benefit for our product. Your pull request will be imported to our ticket system and will go through our internal workflow. You will find a comment containing the ticket number to follow the status.
-        </td>
-    </tr>
-    <tr>
-        <td>
-            Quick-Pick
-        </td>
-        <td>
-            You are a lucky one! The changes you provide are only a small fix which is easy to test and implement. Our developers decided to quickly integrate this to our software.
+            The author has successfully addressed the concern and closed the issue accordingly.
         </td>
     </tr>
     <tr>
