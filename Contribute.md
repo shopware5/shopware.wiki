@@ -58,7 +58,76 @@ It remains active from the preparation of the release until one or two weeks aft
 This precautionary measure ensures that any critical issues discovered after the release can be quickly addressed with an additional release. 
 After this transition period, the `next` branch is merged back into the main branch, and work continues as usual.
 
-## Workflow
-* Before creating a pull request, it's important to ensure that your branch is up to date with the latest changes from the target branch. To accomplish this, we recommend performing a rebase on your branch:
+# The developing workflow on GitHub
+>Before creating a pull request, it's important to ensure that your branch is up to date with the latest changes from the target branch. To accomplish this, we recommend performing a rebase on your branch:
 `git pull --rebase repository-name target-branch` (git pull --rebase origin 5.7)
+
+When you create a new pull request on GitHub normally it will get a first sight within a week. We do regular meetings to screen all new pull requests on GitHub. In this meeting there is a team of up to five shopware developers of different specialisations which will discuss your changes. Together we decide what will happen next to your pull request. We will set one of the following labels which indicate the status of the pull request. Here is a list of all possible states.
+
+<table cellpadding="0" cellspacing="0" width="100%">
+    <tr>
+        <th width="280">Label</th>
+        <th>What does it mean?</th>
+    </tr>
+    <tr>
+        <td>
+            <img src="/community/img/label-incomplete.jpg" />
+        </td>
+        <td>
+            Your pull request is incomplete. It is either missing some of the necessary information, or your code implementation is not sufficient to fix the issue. Mostly there will be a comment by our developers which gives you further information of what is missing.
+        </td>
+    </tr>
+    <tr>
+        <td>
+            <img src="/community/img/label-tests.jpg" />
+        </td>
+        <td>
+            When you want to commit a new feature or bigger change it is highly necessary that you provide the corresponding tests for it. We only accept new features or bug fixes which are completely tested.
+        </td>
+    </tr>
+    <tr>
+        <td>
+            <img src="/community/img/label-question.jpg" />
+        </td>
+        <td>
+            Our developers have a question about your code and want to talk with you. They will either comment directly in your code or in the main conversation of the pull request. Try to give them all needed information as detailed as possible so that they can understand what you want to achieve with your changes.
+        </td>
+    </tr>
+    <tr>
+        <td>
+            <img src="/community/img/label-declined.jpg" />
+        </td>
+        <td>
+            Your pull request was declined by our developers and is closed. No reason to be sad. It can have very different reasons. We understand that it sometimes can be hard to understand the reason behind this. Mostly there will be a comment by our developers about why it was declined.
+        </td>
+    </tr>
+    <tr>
+        <td>
+            <img src="/community/img/label-scheduled.jpg" />
+        </td>
+        <td>
+            Yeaha! You made the first step towards the holy grail. Your changes had been reviewed by our developers and they decided that you provided a good benefit for our product. Your pull request will be imported to our ticket system and will go through our internal workflow. You will find a comment containing the ticket number to follow the status.
+        </td>
+    </tr>
+    <tr>
+        <td>
+            <img src="/community/img/label-pick.jpg" />
+        </td>
+        <td>
+            You are a lucky one! The changes you provide are only a small fix which is easy to test and implement. Our developers decided to quickly integrate this to our software.
+        </td>
+    </tr>
+    <tr>
+        <td>
+            <img src="/community/img/label-accepted.jpg" />
+        </td>
+        <td>
+            Your changes are finally accepted. The pull request passed our internal workflow. Your changes will be released with one of the next releases.
+        </td>
+    </tr>
+</table>
+
+<div class="alert alert-warning">
+<b>Important</b>: The first three labels (Incomplete, Missing Tests, Question) mean that you have to take action! After the label was added you have up to one week to update the pull request and provide the missing information or implementation. If there is no reaction from you within that week the pull request will be declined without further reason.
+</div>
 
