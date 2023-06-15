@@ -43,7 +43,6 @@ To avoid that your pull request gets rejected, you should always check that you 
 - Is your implementation missing some important parts? For example translations, downward compatibility, compatibility to important plugins, etc.
 - Did you provide the necessary tests for your implementation?
 - Is there already an existing pull request tackling the same issue?
-- Write your commit messages in English, have them short and descriptive and squash your commits meaningfully.
 
 # Branching model Shopware 5
 
