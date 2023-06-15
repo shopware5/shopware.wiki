@@ -1,3 +1,9 @@
+# Introduction
+
+First of all, thank you! You have decided to contribute code to our software and become a member of the large shopware community. We appreciate your hard work and want to handle it with the most possible respect.
+
+To ensure the quality of our code and our products we have created a small guideline we all should endorse to. It helps you and us to collaborate with our software. Following these guidelines will help us to integrate your changes in our daily workflow.
+
 # General information
 
 **We are using [Conventional Commits](https://www.conventionalcommits.org/en/v1.0.0/)**
@@ -27,6 +33,17 @@ That is why we are also adapt that to branch names.
 >feat: Implement user profile image upload functionality`
 >
 >fixes: #456`
+
+# Requirements for a successful pull request
+
+To avoid that your pull request gets rejected, you should always check that you provided all necessary information. Here is a check-list with some requirements you should always consider when committing new changes.
+
+- Do you made entries in the correct `Upgrade.md` file with a small documentation of your changes?
+- Does your pull request address the correct shopware version? Breaks and features cannot be merged in a patch release.
+- Is your implementation missing some important parts? For example translations, downward compatibility, compatibility to important plugins, etc.
+- Did you provide the necessary tests for your implementation?
+- Is there already an existing pull request tackling the same issue?
+- Write your commit messages in English, have them short and descriptive and squash your commits meaningfully.
 
 # Branching model Shopware 5
 
