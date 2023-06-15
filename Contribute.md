@@ -126,7 +126,22 @@ When you create a new pull request on GitHub normally it will get a first sight 
     </tr>
 </table>
 
+**Important**: 
 `
-**Important**: The first three labels (Incomplete, Missing Tests, Question) mean that you have to take action! After the label was added you have up to one week to update the pull request and provide the missing information or implementation. If there is no reaction from you within that week the pull request will be declined without further reason.
+The first three labels (Incomplete, Missing Tests, Question) mean that you have to take action! After the label was added you have up to one week to update the pull request and provide the missing information or implementation. If there is no reaction from you within that week the pull request will be declined without further reason.
 `
 
+## Why a pull request gets declined
+So the worst thing happened, your pull request was declined. No reason to be upset. We know that it sometimes can be hard to understand why your pull request was rejected. We want be as transparent as possible, but sometimes it can also rely on internal decisions. Here is a list with common reasons why we reject a pull request.
+
+- The pull request does not fulfill the requirements of the list above.
+- You did not updated your pull request with the necessary info after a specific label was added.
+- The change you made is already a part of a current change by shopware and is handled internally.
+- The benefit of your change is not relevant for the whole product but only for your personal intent.
+- The benefit of your change is too minor. Sometimes we do not have enough resources to handle every small change.
+- Your change implements a feature which does not fit to our roadmap or our company values.
+
+## The Shopware CLA
+
+When submitting your code to Shopware you need to sign our [CLA (Contributor License Agreement)](https://github.com/shopware5/shopware/blob/5.3/CLA.md).
+This CLA ensures that Shopware will stay an open and living product. In short, you give the explicit right to use your code in Shopware to shopware AG.
