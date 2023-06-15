@@ -105,7 +105,7 @@ When you create a new pull request on GitHub normally it will get a first sight 
             Closed by author
         </td>
         <td>
-            The author has successfully addressed the concern and closed the issue accordingly.
+            The author has successfully addressed the concern and closed the issue and the pull request accordingly.
         </td>
     </tr>
     <tr>
