@@ -126,7 +126,7 @@ When you create a new pull request on GitHub normally it will get a first sight 
     </tr>
 </table>
 
-<div class="alert alert-warning">
-<b>Important</b>: The first three labels (Incomplete, Missing Tests, Question) mean that you have to take action! After the label was added you have up to one week to update the pull request and provide the missing information or implementation. If there is no reaction from you within that week the pull request will be declined without further reason.
-</div>
+`
+**Important**: The first three labels (Incomplete, Missing Tests, Question) mean that you have to take action! After the label was added you have up to one week to update the pull request and provide the missing information or implementation. If there is no reaction from you within that week the pull request will be declined without further reason.
+`
 
