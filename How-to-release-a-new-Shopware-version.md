@@ -16,6 +16,16 @@ This is needed for the extension store and plugin manufacturers.
 
 Make sure that the package testsuite is running and green. (To be moved to GitHub)
 
+# Manual package test
+
+- Go to the ['create release package'](https://github.com/shopware5/shopware/actions/workflows/create-release.yml) job and start the workflow manually
+- Go to the ['create update package'](https://github.com/shopware5/shopware/actions/workflows/create-update.yml) job and start the workflow manually
+- Download the artifacts of both jobs
+- You may need to adjust the version manually in those places:
+  - engine/Shopware/Kernel.php
+  - recovery/install/data/version
+- Start manual testing
+
 # Release
 
 - Create a new tag `GIT_COMMITTER_DATE="$(git show --format=%aD | head -1)" git tag -s -a v5.7.20 -m "Tag version 5.7.20"`
