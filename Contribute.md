@@ -13,16 +13,12 @@ It helps teams communicate changes effectively, automate release notes, and impr
 By using predefined types and scopes, such as feat for new features and fix for bug fixes, it simplifies the process of tracking and understanding code changes.
 That is why we are also adapt that to branch names.
 
-
-### Examples:
-
-**Branches**
+### Branches
 >fix/resolve-issue-with-user-login-validation
 
 >feat/Implement-user-profile-image-upload-functionality
 
-
-**Commit message**
+### Commit message:
 
 <table cellpadding="0" cellspacing="0" width="100%">
     <tr>
