@@ -24,15 +24,58 @@ That is why we are also adapt that to branch names.
 
 **Commit message**
 
->
+<table cellpadding="0" cellspacing="0" width="100%">
+    <tr>
+        <th>Prefix</th>
+        <th>Name</th>
+        <th>Description</th>
+    </tr>
+    <tr>
+        <td>feat</td>
+        <td>Features</td>
+        <td>A new feature</td>
+    </tr>
+    <tr>
+        <td>fix</td>
+        <td>Bug Fixes</td>
+        <td>A bug fix</td>
+    </tr>
+    <tr>
+        <td>test</td>
+        <td>Tests</td>
+        <td>Adding missing tests or correcting existing tests</td>
+    </tr>
+    </tr>
+    <tr>
+        <td>ci</td>
+        <td>Continuous Integrations</td>
+        <td>Changes to our CI configuration files and scripts (example scopes: Travis, Circle, BrowserStack, SauceLabs)</td>
+    </tr>
+    <tr>
+        <td>chore</td>
+        <td>Chores</td>
+        <td>Other changes that don't modify src or test files</td>
+    </tr>
+    <tr>
+        <td>revert</td>
+        <td>Reverts</td>
+        <td>Reverts a previous commit</td>
+    </tr>
+</table>
+
+Use the following operators in the commit message body to close the issue: 
+- fix
+- close
+- resolve
+
 >fix: resolve issue with user login validation
 >
->fixes: #123
+>fix: #123
 
 
 >feat: Implement user profile image upload functionality`
 >
->fixes: #456`
+>resolve: #456`
 
 # Requirements for a successful pull request
 
