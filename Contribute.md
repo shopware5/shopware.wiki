@@ -13,13 +13,8 @@ It helps teams communicate changes effectively, automate release notes, and impr
 By using predefined types and scopes, such as feat for new features and fix for bug fixes, it simplifies the process of tracking and understanding code changes.
 That is why we are also adapt that to branch names.
 
-### Branches
->fix/resolve-issue-with-user-login-validation
-
->feat/Implement-user-profile-image-upload-functionality
-
-### Commit message:
-
+## Branches and commits
+Branches and commit uses the folling prefixes:
 <table cellpadding="0" cellspacing="0" width="100%">
     <tr>
         <th>Prefix</th>
@@ -58,6 +53,15 @@ That is why we are also adapt that to branch names.
         <td>Reverts a previous commit</td>
     </tr>
 </table>
+
+### Branches
+>fix/resolve-issue-with-user-login-validation
+
+>feat/Implement-user-profile-image-upload-functionality
+
+### Commit message:
+
+
 
 Use the following operators in the commit message body to close the issue: 
 - fix
