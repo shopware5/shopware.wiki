@@ -14,7 +14,7 @@ By using predefined types and scopes, such as feat for new features and fix for 
 That is why we are also adapt that to branch names.
 
 ## Branches and commits
-Branches and commit uses the folling prefixes:
+Branches and commit messages have the following prefixes:
 <table cellpadding="0" cellspacing="0" width="100%">
     <tr>
         <th>Prefix</th>
