@@ -89,7 +89,7 @@ To avoid that your pull request gets rejected, you should always check that you 
 
 # Branching model Shopware 5
 
-In the Shopware 5 core project, there are main branches for each major version, such as `5.6` or `5.7`.
+In the Shopware 5 core project, there are main branches for each major version, such as `5.7` or `5.8`.
 When creating a new development branch, it should be based on the latest version of the main branch.
 Typically, all work should be directed towards the main branch of the current major version, unless there is a planned release.
 
@@ -99,6 +99,16 @@ This `next` branch becomes the target for all new work during the release phase.
 It remains active from the preparation of the release until one or two weeks after the release date.
 This precautionary measure ensures that any critical issues discovered after the release can be quickly addressed with an additional release. 
 After this transition period, the `next` branch is merged back into the main branch, and work continues as usual.
+
+If the next major version (like `5.8`) is already in development, but there are also still bug-fixes done on the current major (like `5.7`), you need to merge up the changes to the next major branch. This could be done like this:
+
+```bash
+git checkout 5.8
+git checkout -b merge-up
+git merge --no-ff origin/5.7 -m "Merge branch 5.7 into 5.8" -n
+git push
+```
+This will create a new branch from the next major branch. The changes from the current major branch are merged, after that the branch is pushed. Now a pull request has to be created. After this PR is merged, the changes from the current major are also in the next major branches. Before actually pushing, you may need to resolve conflicts. 
 
 # The developing workflow on GitHub
 >Before creating a pull request, it's important to ensure that your branch is up to date with the latest changes from the target branch. To accomplish this, we recommend performing a rebase on your branch:
