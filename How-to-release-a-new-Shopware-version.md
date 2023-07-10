@@ -32,5 +32,10 @@ Make sure that the package testsuite is running and green. (To be moved to GitHu
 - `git push --tags`
 
 This will trigger the [release workflow](https://github.com/shopware5/shopware/blob/5.7/.github/workflows/create-release.yml).
-After the action is finished, a new releases should be published.
+After the action is finished, a new release is created as draft.
+
+Go to the [release page](https://github.com/shopware5/shopware/releases) and open the edit mode of the draft release.
+
+Press the button ![image](https://github.com/shopware5/shopware/assets/6985627/87138790-64d7-4d0a-a8e9-bd180f990d97) to create the changelog. Check the generated changelog and publish the release.
+
 The action of the [release cache](https://github.com/shopware5/shopware-release-cache) should be executed, to make the release available for the auto-updater.
