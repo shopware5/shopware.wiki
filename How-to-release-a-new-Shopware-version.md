@@ -14,7 +14,7 @@ This is needed for the extension store and plugin manufacturers.
 
 # Run package test pipeline
 
-Make sure that the package testsuite is running and green. (To be moved to GitHub)
+Make sure that the [package test suite](https://github.com/shopware5/package-testsuite) is running and green.
 
 # Manual package test
 
